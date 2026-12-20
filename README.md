@@ -48,6 +48,7 @@ Also: [MOMA workshop at CVPR 2026](https://www.iit.it/en/web/hrii/cvpr2026-works
 
 ## Tools
 
+<p>
 <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
 <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white" alt="NumPy">
@@ -58,6 +59,7 @@ Also: [MOMA workshop at CVPR 2026](https://www.iit.it/en/web/hrii/cvpr2026-works
 <img src="https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?logo=weightsandbiases&logoColor=black" alt="Weights & Biases">
 <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
 <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git">
+</p>
 
 ## Education
 
