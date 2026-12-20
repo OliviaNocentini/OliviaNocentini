@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" role="img" aria-label="Highlights">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .number { font-size: 28px; font-weight: 700; fill: #f0f6fc; }
+  .label { font-size: 13px; fill: #9198a1; }
+  .context { font-size: 11.5px; fill: #848d97; }
+  .card { animation: rise 0.7s ease-out both; }
+  .fill { animation-duration: 1.4s; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); animation-fill-mode: both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+  @media (prefers-reduced-motion: reduce) { .card, .fill { animation: none; } }
+</style>
+<g class="card" style="animation-delay: 0.00s">
+  <rect x="0.5" y="0.5" width="210.0" height="167" rx="10" fill="#151b23" stroke="#3d444d"/>
+  <text class="number" x="18.0" y="50">88%</text>
+  <text class="label" x="18.0" y="78">accuracy on driver states</text>
+  <text class="label" x="18.0" y="96">from skeletal data</text>
+  <text class="context" x="18.0" y="122">IIT · VIVA rail safety</text>
+  <path d="M20.5 146H190.5" stroke="#262c36" stroke-width="5" stroke-linecap="round"/>
+  <path class="fill" d="M20.5 146H170.1" stroke="#4493f8" stroke-width="5" stroke-linecap="round" stroke-dasharray="149.6 149.6" style="animation-name: grow00; animation-delay: 0.40s"/>
+</g>
+<g class="card" style="animation-delay: 0.15s">
+  <rect x="223.5" y="0.5" width="210.0" height="167" rx="10" fill="#151b23" stroke="#3d444d"/>
+  <text class="number" x="241.0" y="50">82.5%</text>
+  <text class="label" x="241.0" y="78">F1 on rehabilitation</text>
+  <text class="label" x="241.0" y="96">exercises, 10 participants</text>
+  <text class="context" x="241.0" y="122">University of Florence</text>
+  <path d="M243.5 146H413.5" stroke="#262c36" stroke-width="5" stroke-linecap="round"/>
+  <path class="fill" d="M243.5 146H383.8" stroke="#4493f8" stroke-width="5" stroke-linecap="round" stroke-dasharray="140.2 140.2" style="animation-name: grow10; animation-delay: 0.55s"/>
+</g>
+<g class="card" style="animation-delay: 0.30s">
+  <rect x="446.5" y="0.5" width="210.0" height="167" rx="10" fill="#151b23" stroke="#3d444d"/>
+  <text class="number" x="464.0" y="50">90%</text>
+  <text class="label" x="464.0" y="78">grasp accuracy in 20</text>
+  <text class="label" x="464.0" y="96">real-robot trials</text>
+  <text class="context" x="464.0" y="122">Ph.D. · ICSR 2022 workshop</text>
+  <path d="M466.5 146H636.5" stroke="#262c36" stroke-width="5" stroke-linecap="round"/>
+  <path class="fill" d="M466.5 146H619.5" stroke="#4493f8" stroke-width="5" stroke-linecap="round" stroke-dasharray="153.0 153.0" style="animation-name: grow20; animation-delay: 0.70s"/>
+</g>
+<g class="card" style="animation-delay: 0.45s">
+  <rect x="669.5" y="0.5" width="210.0" height="167" rx="10" fill="#151b23" stroke="#3d444d"/>
+  <text class="number" x="687.0" y="50">CVPR 2026</text>
+  <text class="label" x="687.0" y="78">lead organiser of the</text>
+  <text class="label" x="687.0" y="96">MOMA workshop</text>
+  <text class="context" x="687.0" y="122">IEEE/CVF</text>
+</g>
+<style>
+  @keyframes grow00 { from { stroke-dashoffset: 149.6; opacity: 0; } 8% { opacity: 1; } to { stroke-dashoffset: 0; opacity: 1; } }
+  @keyframes grow10 { from { stroke-dashoffset: 140.2; opacity: 0; } 8% { opacity: 1; } to { stroke-dashoffset: 0; opacity: 1; } }
+  @keyframes grow20 { from { stroke-dashoffset: 153.0; opacity: 0; } 8% { opacity: 1; } to { stroke-dashoffset: 0; opacity: 1; } }
+</style>
+</svg>
